@@ -2,7 +2,7 @@
 
 **Due 11/11/26 11:59PM PT**
 
-100 points total + extra credit (0.8 points on the final course grade)
+100 points total + 10 quiz questions extra credit (0.8 points on the final course grade)
 
 ## Overview
 
